@@ -6,11 +6,21 @@
 
 ## 资料分类
 
+```text
+课程名/
+├── Lectures/
+├── References/
+└── Exercises/
+    ├── Past Exams/
+    └── Assignments/
+```
+
 - `Lectures/` 存放课堂课件。
 - `References/` 存放参考书和补充资料。
-- `Practice/` 存放练习题和试卷，其中 `Exercises/` 用于练习题，`Past_Exams/` 用于历年真题和考试回忆。
+- `Exercises/Past Exams/` 存放历年试卷、样卷和考试回忆。
+- `Exercises/Assignments/` 存放作业、练习题和配套答案。
 
-
+大学物理实验按实验名称归档。
 
 ## 版权声明
 
